@@ -101,8 +101,8 @@ What that has meant in practice:
 
 ### 📊 Stats
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=siddhant3030&show_icons=true&locale=en&layout=compact" alt="siddhant3030" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=siddhant3030&show_icons=true&locale=en&layout=compact" alt="Most used languages" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=siddhant3030&show_icons=true&locale=en" alt="siddhant3030" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=siddhant3030&show_icons=true&locale=en" alt="GitHub stats" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=siddhant3030&" alt="siddhant3030" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=siddhant3030&" alt="Contribution streak" /></p>
