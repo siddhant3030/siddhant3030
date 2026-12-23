@@ -113,8 +113,8 @@ What that has meant in practice:
 ### 📊 Stats
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=siddhant3030&show_icons=true&hide_border=true&count_private=true&theme=github_dark" /><img height="165" src="https://github-readme-stats.vercel.app/api?username=siddhant3030&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=siddhant3030&layout=compact&hide_border=true&langs_count=8&theme=github_dark" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=siddhant3030&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" /><img height="165" src="./profile/stats-light.svg" alt="GitHub stats" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" /><img height="165" src="./profile/top-langs-light.svg" alt="Most used languages" /></picture>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=siddhant3030&hide_border=true&theme=github-dark-blue" /><img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=siddhant3030&hide_border=true" alt="Contribution streak" /></picture>
