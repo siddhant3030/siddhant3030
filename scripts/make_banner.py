@@ -15,23 +15,23 @@ THEMES = {
 }
 LAYOUTS = {
     "wide": dict(
-        w=840, h=390, fs=20, char=12, x=32, prompt_y=82,
+        w=840, h=236, fs=17, char=10.2, x=24, prompt_y=56,
         ask='ask "who funds rural schools in India?"',
-        nodes=dict(sup=(32, 190, 176, 56, "supervisor"),
-                   r1=(332, 124, 196, 50, "researcher"), r2=(332, 193, 196, 50, "researcher"),
-                   r3=(332, 262, 196, 50, "researcher"), ans=(652, 190, 156, 56, "answer")),
-        out=["M208 218 C270 218 270 149 332 149", "M208 218 H332", "M208 218 C270 218 270 287 332 287"],
-        back=["M528 149 C590 149 590 218 652 218", "M528 218 H652", "M528 287 C590 287 590 218 652 218"],
-        done_y=354, done="answer ready, every claim cited", cite_inline=True),
+        nodes=dict(sup=(24, 115, 150, 38, "supervisor"),
+                   r1=(336, 74, 168, 34, "researcher"), r2=(336, 117, 168, 34, "researcher"),
+                   r3=(336, 160, 168, 34, "researcher"), ans=(686, 115, 130, 38, "answer")),
+        out=["M174 134 C255 134 255 91 336 91", "M174 134 H336", "M174 134 C255 134 255 177 336 177"],
+        back=["M504 91 C595 91 595 134 686 134", "M504 134 H686", "M504 177 C595 177 595 134 686 134"],
+        done_y=219, done="answer ready, every claim cited"),
     "mobile": dict(
-        w=420, h=452, fs=18, char=10.8, x=22, prompt_y=80,
+        w=420, h=304, fs=17, char=10.2, x=18, prompt_y=56,
         ask='ask "who funds schools?"',
-        nodes=dict(sup=(125, 112, 170, 50, "supervisor"),
-                   r1=(18, 214, 120, 50, "agent"), r2=(150, 214, 120, 50, "agent"),
-                   r3=(282, 214, 120, 50, "agent"), ans=(125, 316, 170, 50, "answer")),
-        out=["M210 162 C210 190 78 186 78 214", "M210 162 V214", "M210 162 C210 190 342 186 342 214"],
-        back=["M78 264 C78 292 210 288 210 316", "M210 264 V316", "M342 264 C342 292 210 288 210 316"],
-        done_y=416, done="every claim cited", cite_inline=True),
+        nodes=dict(sup=(130, 74, 160, 36, "supervisor"),
+                   r1=(18, 140, 120, 36, "agent"), r2=(150, 140, 120, 36, "agent"),
+                   r3=(282, 140, 120, 36, "agent"), ans=(130, 206, 160, 36, "answer")),
+        out=["M210 110 C210 130 78 120 78 140", "M210 110 V140", "M210 110 C210 130 342 120 342 140"],
+        back=["M78 176 C78 196 210 186 210 206", "M210 176 V206", "M342 176 C342 196 210 186 210 206"],
+        done_y=278, done="every claim cited"),
 }
 
 
@@ -55,9 +55,9 @@ def build(layout, c):
 
     # window
     out.append(f'<rect x="1" y="1" width="{L["w"]-2}" height="{L["h"]-2}" rx="12" fill="{c["bg"]}" stroke="{c["line"]}"/>')
-    out.append(f'<path d="M1 40V13a12 12 0 0 1 12-12H{L["w"]-13}a12 12 0 0 1 12 12V40Z" fill="{c["bar"]}" stroke="{c["line"]}"/>')
+    out.append(f'<path d="M1 28V13a12 12 0 0 1 12-12H{L["w"]-13}a12 12 0 0 1 12 12V28Z" fill="{c["bar"]}" stroke="{c["line"]}"/>')
     for i, col in enumerate(("#ff5f57", "#febc2e", "#28c840")):
-        out.append(f'<circle cx="{22+i*20}" cy="21" r="6" fill="{col}"/>')
+        out.append(f'<circle cx="{18+i*16}" cy="15" r="4.5" fill="{col}"/>')
 
     # typed question: a cover shrinks to the right while the caret follows its edge
     x, y = L["x"], L["prompt_y"]
@@ -96,7 +96,7 @@ def build(layout, c):
                    + text(lx, ly, label, c["text"], size) + "</g>")
         if cite:
             bar = anim(f"0%,{at+1}%{{transform:scaleX(0);opacity:1}}{cite[1]}%{{transform:scaleX(1);opacity:1}}{cite[1]+3}%,100%{{transform:scaleX(1);opacity:0}}", "linear")
-            out.append(f'<rect class="{bar}" x="{nx+12}" y="{ny+h-9}" width="{w-24}" height="3" rx="1.5" fill="{color}" '
+            out.append(f'<rect class="{bar}" x="{nx+12}" y="{ny+h-6}" width="{w-24}" height="2.5" rx="1.5" fill="{color}" '
                        f'opacity="0" style="transform-origin:{nx+12}px 0"/>')
             out.append(f'<g class="{appear(cite[1])}">' + text(lx + (len(label)+1)*ch*size/fs, ly, f"[{cite[0]}]", c["orange"], size, 'font-weight="700"') + "</g>")
     node("sup", c["purple"], 20)
