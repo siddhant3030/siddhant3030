@@ -8,7 +8,14 @@
   <a href="mailto:ssiddhant3030@gmail.com">ssiddhant3030@gmail.com</a>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/assets/banner-mobile-dark.svg" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/assets/banner-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/assets/banner-wide-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/assets/banner-wide-light.svg" alt="Animation: a question goes to a supervisor agent, fans out to three researchers, and returns as a cited answer" />
+  </picture>
+</p>
 
 ### 🔨 Now building: [Sangam](https://github.com/project-tech4dev/sangam)
 
@@ -56,6 +63,10 @@ What that has meant in practice:
 - [Sangam: one place to find who funds what](https://projecttech4dev.org/sangam-one-place-to-find-who-funds-what-in-indias-social-sector/)
 - [Understanding the fundraising challenge for grassroots CSOs](https://projecttech4dev.org/understanding-the-fundraising-challenge-for-grassroots-csos/)
 
+<details>
+<summary><b>More writing: data engineering, backend, maps and speech</b></summary>
+<br/>
+
 **Data engineering**
 
 - [Exploring data integration with PyAirbyte and Airbyte connectors](https://medium.com/@ssiddhant3030/exploring-data-integration-with-pyairbyte-and-airbyte-connectors-965673b7042e)
@@ -80,7 +91,13 @@ What that has meant in practice:
 - [R mapping and Leaflet](https://glific.org/r-mapping-and-leaflet/)
 - [Google ASR](https://glific.org/google-asr/)
 
+</details>
+
 ### 💼 Earlier work
+
+<details>
+<summary><b>Glific, Dalgo, Airbyte, and dbt projects for NGOs</b></summary>
+<br/>
 
 - [Glific](https://glific.org): a two-way WhatsApp messaging platform, built in Elixir/Phoenix
 - [Dev Data Platform / Dalgo](https://github.com/DevDataPlatform/DDP_backend): an ELT platform on Airbyte, dbt and Superset
@@ -94,6 +111,8 @@ What that has meant in practice:
   [Arghyam](https://github.com/DalgoT4D/dbt_arghyam) ·
   [SHOFCO](https://github.com/DalgoT4D/dbt_shofco) ·
   [Ummeed](https://github.com/DalgoT4D/dbt_ummeed)
+
+</details>
 
 ### 🧰 Toolbox
 
