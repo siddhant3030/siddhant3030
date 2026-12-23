@@ -113,8 +113,8 @@ What that has meant in practice:
 ### 📊 Stats
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" /><img height="165" src="./profile/stats-light.svg" alt="GitHub stats" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" /><img height="165" src="./profile/top-langs-light.svg" alt="Most used languages" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/profile/stats-dark.svg" /><img height="165" src="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/profile/stats-light.svg" alt="GitHub stats" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/profile/top-langs-dark.svg" /><img height="165" src="https://raw.githubusercontent.com/siddhant3030/siddhant3030/main/profile/top-langs-light.svg" alt="Most used languages" /></picture>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=siddhant3030&hide_border=true&theme=github-dark-blue" /><img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=siddhant3030&hide_border=true" alt="Contribution streak" /></picture>
