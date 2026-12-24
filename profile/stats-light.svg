@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Siddhant Singh &#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 44, Total Commits  (last year) : 967, Total PRs: 617, Total Issues: 424, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 44, Total Commits  (last year) : 967, Total PRs: 618, Total Issues: 424, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 53.26047395819377;
+        stroke-dashoffset: 53.260307111211425;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >617</text>
+      >618</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
