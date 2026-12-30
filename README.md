@@ -2,6 +2,7 @@
 <h3 align="center">An engineer who loves to experiment. I build AI agents and data systems, and write about what breaks.</h3>
 
 <p align="center">
+  <a href="https://siddhant3030.github.io"><b>My website</b></a> ·
   <a href="https://github.com/project-tech4dev/sangam">Sangam</a> ·
   <a href="https://asksangam.org">asksangam.org</a> ·
   <a href="https://medium.com/@ssiddhant3030">Medium</a> ·
@@ -39,6 +40,27 @@ What that has meant in practice:
 `Python` `FastAPI` `LangGraph` `Claude` `Postgres + pgvector` `Neo4j` `Next.js` `Langfuse` `Docker` `AWS`
 
 [Repo](https://github.com/project-tech4dev/sangam) · [Live app](https://asksangam.org) · [Generated wiki](https://wiki.asksangam.org)
+
+### 🧠 My AI skills
+
+- **Building agents:** multi-agent systems, autonomous research agents, human-in-the-loop workflows, secure text-to-SQL,
+  and [Chat with Data in Dalgo](https://projecttech4dev.org/building-dalgos-ai-copilot-from-user-questions-to-a-stateful-multi-agent-architecture/)
+- **Context and memory:** context engineering, long-running workflows, agent skills and
+  [persistent memory](https://ssiddhant3030.substack.com/p/write-down-the-why-nine-weeks-of)
+- **Evals and observability:** AI evaluations and
+  [trace-based analysis](https://projecttech4dev.org/how-tracing-every-run-became-our-path-to-self-improving-ai-agents/)
+- **Cost and speed:** model experiments, latency, context use and
+  [lower inference cost](https://projecttech4dev.org/how-we-cut-token-usage-in-our-agents/)
+- **Security and privacy:** prompt injection prevention, agent permissions, AI architecture reviews across Glific and
+  Kaapi, and [protecting personal data](https://github.com/siddhant3030/virelia)
+- **Helping teams build with AI:** an
+  [AI-assisted development harness](https://projecttech4dev.org/how-the-dalgo-team-uses-ai-assisted-development-workflows/), and help for other
+  teams adopting it
+
+**Researching now:** [Graph RAG, agent memory](https://github.com/siddhant3030/ai-learnings/tree/HEAD/research), agent
+harness design and self-improving agents.
+
+More about my work and all my posts: [siddhant3030.github.io](https://siddhant3030.github.io)
 
 ### 🧪 Experiments
 
